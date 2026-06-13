@@ -1,0 +1,17 @@
+# Environments & secrets
+.env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Vector store — a build artifact, rebuilt by `uv run python -m policy_assistant.ingest`
+data/chroma/
+
+# Per-run eval artifacts (committed snapshot lives in the README)
+evals/results/
+
+# NOTE: data/raw/policies/ (the source PDF corpus) IS committed so the index
+# is reproducible in CI/Docker without fetching anything at build time.
